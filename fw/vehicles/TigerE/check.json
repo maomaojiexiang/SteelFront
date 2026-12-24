@@ -1,0 +1,9 @@
+{
+ "donor_bundle": "vehicle_lighttank_fra-ft17",
+ "new_bundle": "vehicle_custom_tiger_e",
+ "extra_chunks": 68,
+ "extra_firstmip2": 14,
+ "must_h32_firstmip2": [
+  1096651176
+ ]
+}

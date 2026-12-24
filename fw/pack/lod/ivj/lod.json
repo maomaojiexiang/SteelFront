@@ -1,0 +1,26 @@
+{
+ "res": "gameplay/vehicles/custom_ivj/ivj_mesh",
+ "resSha1": "d81b6d172b1b9da3e11e0e0f94b40bd4866d71ce",
+ "source": {
+  "8c6f978e-20e7-4e8c-a909-5695c80e59b1": "00f5b8ee63fcca0f4539493436434d620ff1d073",
+  "ebf58fd4-1510-4a21-8f66-0ca0335a249f": "49a083fcb3bd646075ed044e139f0d21424b3d7e",
+  "fe4fb154-58f8-4112-bf47-96d177511351": "b7b8cccf7b9c52c3f4de06b3af8eff4affdf1e8d",
+  "94c7caac-bc74-440a-9f7b-7b4e5a556d83": "db9b19bce0713af4cc39ec06b552774ba93a3366",
+  "5360c07c-a6bb-4cf4-8119-1802352bd16d": "c0850900b390699a317c5e42ecb5d49bb6c6fe40",
+  "0040a2d4-5ea8-4714-b231-1b7065a09ead": "a1b89bbb84f5487e4777b4e619c9be0c8b150ae5"
+ },
+ "levels": {
+  "1": "ebf58fd4-1510-4a21-8f66-0ca0335a249f",
+  "2": "fe4fb154-58f8-4112-bf47-96d177511351",
+  "3": "94c7caac-bc74-440a-9f7b-7b4e5a556d83",
+  "4": "5360c07c-a6bb-4cf4-8119-1802352bd16d",
+  "5": "0040a2d4-5ea8-4714-b231-1b7065a09ead"
+ },
+ "old": {
+  "1": 5581760,
+  "2": 5045168,
+  "3": 4667040,
+  "4": 4431296,
+  "5": 4352496
+ }
+}

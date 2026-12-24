@@ -1,0 +1,24 @@
+{
+ "res": "gameplay/vehicles/custom_ivj/ivj_wreck_mesh",
+ "resSha1": "f3521581f7a0c69eeab9b689e86b27dd24ff3215",
+ "source": {
+  "eb688e86-7c26-4dbe-90ac-c3888856f053": "4f7ee84efb048839fea455286630d48522d2926b",
+  "87f46572-9581-4f76-aa43-157880648d61": "220db6539543a3d153123e3a96a565cc921457fb",
+  "86f2c14f-a6e4-45bf-a492-be69e7c95fcd": "13b1c354d84f6298161de7cf1ee5644bd3b975ec",
+  "a8ec6e0a-f3cd-430f-a260-7f63884519c3": "fc005c5ba710a24d3fb0a93bf076281a35bc03a0",
+  "7f3ba592-6bfa-4c97-825d-e6a78594eda5": "cd75de29c589006504c18cf4cfa218cdcf0073d2",
+  "9495b579-41dd-400c-9cf9-ae508455e2ef": "c30ddb1e24d7af3799495fbffba45d1ef760a10a"
+ },
+ "levels": {
+  "2": "86f2c14f-a6e4-45bf-a492-be69e7c95fcd",
+  "3": "a8ec6e0a-f3cd-430f-a260-7f63884519c3",
+  "4": "7f3ba592-6bfa-4c97-825d-e6a78594eda5",
+  "5": "9495b579-41dd-400c-9cf9-ae508455e2ef"
+ },
+ "old": {
+  "2": 2430064,
+  "3": 2319264,
+  "4": 2230656,
+  "5": 2198080
+ }
+}

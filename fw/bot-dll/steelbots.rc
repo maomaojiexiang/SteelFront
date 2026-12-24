@@ -1,0 +1,17 @@
+#include <winver.h>
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION 1,1,0,0
+PRODUCTVERSION 1,1,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_DLL
+BEGIN
+ BLOCK "StringFileInfo" BEGIN BLOCK "040904b0" BEGIN
+  VALUE "FileDescription", "STEEL mod: bot tanks for BF1BOT v0.5.1 (offline game only)"
+  VALUE "FileVersion", "1.1"
+  VALUE "InternalName", "steelbots"
+  VALUE "OriginalFilename", "dsound.dll"
+  VALUE "ProductName", "STEEL"
+  VALUE "ProductVersion", "1.1"
+ END END
+ BLOCK "VarFileInfo" BEGIN VALUE "Translation", 0x409, 1200 END
+END

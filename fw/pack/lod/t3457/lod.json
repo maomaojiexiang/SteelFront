@@ -1,0 +1,24 @@
+{
+ "res": "gameplay/vehicles/custom_t3457/t3457_mesh",
+ "resSha1": "5424811c7fab5b96407dfc203c1d36d8bac20b2f",
+ "source": {
+  "fef8c406-70ad-4c69-a995-6472fd326265": "52e80ba97b1ed66cbfe67b1858a20e59f8303703",
+  "12c4a9af-bd5c-4dcb-9a59-93c44adaec69": "18bd48ac5d3bc596df79b2977b278b718fa2075d",
+  "202211b9-2d84-4841-bc28-89c22477e575": "72238e6b91d7944f370db7ec956a3d423acb36c0",
+  "a1ed9700-7d48-4796-9d63-907726edeecf": "8c20b8b5ceb818145d30176e31126a951ad54ff5",
+  "32665d4f-becd-4a0f-8756-f76d318b7f5d": "063deccbbf9dfedd5389f20917cfc9ad27736bd5",
+  "a54b45e6-5566-4182-8ef8-e3d5887f54fd": "7c5fede5de39a7876d80da3d4dd29cc5c1629acd"
+ },
+ "levels": {
+  "2": "202211b9-2d84-4841-bc28-89c22477e575",
+  "3": "a1ed9700-7d48-4796-9d63-907726edeecf",
+  "4": "32665d4f-becd-4a0f-8756-f76d318b7f5d",
+  "5": "a54b45e6-5566-4182-8ef8-e3d5887f54fd"
+ },
+ "old": {
+  "2": 1307200,
+  "3": 1015984,
+  "4": 921744,
+  "5": 866208
+ }
+}

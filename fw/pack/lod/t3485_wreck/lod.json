@@ -1,0 +1,26 @@
+{
+ "res": "gameplay/vehicles/custom_t3485/t3485_wreck_mesh",
+ "resSha1": "642d64f20847c743b8bcec5ead43d632321a08c4",
+ "source": {
+  "0f4532d6-2d09-47b7-a80b-55f1985c9605": "215fc53fee6f03b25fba3b4e3ce2525613feaf16",
+  "16a53cd4-dede-4c25-9312-c5d42dbbe469": "24ebc53e94ae16800387ed33eac14df2cea5966f",
+  "2f8550a4-a07b-4940-8391-749a6fbfdb07": "0ec4835e1961516e134fcf9c3a1e6697a56b64b4",
+  "6f0dd47b-3aa5-41d3-bcf1-a9e201898deb": "e4b8e3a9880f016e0fbc67e41e81c67db3f02d3e",
+  "1eb292d5-2e36-440a-903f-6a6507a52a5b": "1fa045aac0c0cbeca6fbd6cabee4f0e6b3d14505",
+  "1c6f22d5-cce5-4b26-84d4-2bffe80c9309": "7c2d3925cc927c191867316ca11168294b40e1d6"
+ },
+ "levels": {
+  "1": "16a53cd4-dede-4c25-9312-c5d42dbbe469",
+  "2": "2f8550a4-a07b-4940-8391-749a6fbfdb07",
+  "3": "6f0dd47b-3aa5-41d3-bcf1-a9e201898deb",
+  "4": "1eb292d5-2e36-440a-903f-6a6507a52a5b",
+  "5": "1c6f22d5-cce5-4b26-84d4-2bffe80c9309"
+ },
+ "old": {
+  "1": 2879584,
+  "2": 2899840,
+  "3": 2903248,
+  "4": 2861504,
+  "5": 2810160
+ }
+}

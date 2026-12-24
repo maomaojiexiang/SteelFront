@@ -1,0 +1,21 @@
+{
+  "Title": "GangTieQianXian Vehicle Pack",
+  "Category": "Vehicles",
+  "Description": "Vehicle pack for BF1 (offline). One file, no other vehicle mod needed.",
+  "Out": "VehiclePack",
+  "Atlases": [
+    {"Asset": "ui/textures/uivehicleicons", "Chunk": "e9cc2fc0-d631-8693-0fff-b99f15b2fc2b", "Width": 512},
+    {"Asset": "ui/shared/texturemappings/vehicledeploytexturestiny", "Chunk": "a896eabe-917b-c940-6c3b-52a736ef1631", "Width": 256},
+    {"Asset": "ui/static/sharedicons", "Chunk": "61e026ba-7c56-120c-326a-c3b9f5014d9b", "Width": 1024}
+  ],
+  "HudAssets": ["ui/ingame/hud/widgets/vehiclestatusinfowidget", "ui/ingame/hud/widgets/vehicleinventorylayoutwidget", "ui/ingame/hud/widgets/vehicleequipmentinventorylayoutwidget"],
+  "SharedPattern": "^(gameplay/(blueprintbundles/vehicles_|teams/bfteamdata|vehiclespawnerprefabs/)|levels/|xpack[^/]*/|persistence/|ui/|localization/)",
+  "Cars": [
+    {"Id": "TigerE", "OpenLocks": [1147974070, 2964888493, 3071717860], "Icons": true, "ObserverSquadSpot": true, "PackageTexture": "Tiger-E", "Mod": "ref/TigerE_v87.fbmod", "Vehicle": "gameplay/vehicles/custom_tiger_e/tiger_e_test", "BotFolder": "GER_A7V_TigerE", "HullMgPart": 5, "HullMgUnlock": 889231663, "Mesh": "gameplay/vehicles/custom_tiger_e/tiger_e_mesh", "Slot5": "select", "Hud": []},
+    {"Id": "T3485", "OpenLocks": [3731413318], "Icons": true, "Mod": "T3485/v3452.fbmod", "Base": "ref/v86.fbmod", "Vehicle": "gameplay/vehicles/custom_t3485/t3485_test", "BotFolder": "GER_A7V_3485", "TurretNotice": true, "LeakMark": true, "DropFrames": true, "Drop": ["gameplay/vehicles/custom_t3485/leakworldframe", "gameplay/vehicles/custom_t3485/leakmapframe", "gameplay/vehicles/custom_t3485/leakfill"], "HullMgPart": 5, "HullMgUnlock": 1204658009, "Mesh": "gameplay/vehicles/custom_t3485/t3485_mesh", "RegisterStates": 3, "Slot5": "select", "Hud": ["vehicles/T3485_3422/stages/85-flare-counter.ps1"]},
+    {"Id": "T3457", "OpenLocks": [1147974070, 2964888493, 3071717860], "Icons": true, "ApShellItem": "ID_T3457_ITEM_HE57", "Mod": "T3457/v5721.fbmod", "Base": "ref/TigerE_v87.fbmod", "Vehicle": "gameplay/vehicles/custom_t3457/t3457_test", "BotFolder": "GER_A7V_3457", "TurretNotice": true, "RegisterStates": 1, "HullMgPart": 5, "HullMgUnlock": 1733740182, "Mesh": "gameplay/vehicles/custom_t3457/t3457_mesh", "Slot5": "passive", "Hud": ["pack/hud-passive.ps1"]},
+    {"Id": "IVF1", "OpenLocks": [3731413318, 2403004663], "Icons": true, "Mod": "IVF1/v4110.fbmod", "Base": "ref/TigerE_v87.fbmod", "Vehicle": "gameplay/vehicles/custom_ivf1/custom_ivf1", "BotFolder": "GER_A7V_IF1", "HullMgPart": 12, "HullMgUnlock": 3150215247, "Mesh": "gameplay/vehicles/custom_ivf1/ivf1_mesh", "HullMgShape": {"Res": "gameplay/vehicles/custom_ivf1/ivf1_physics_win32", "Move": [-0.1525, 0.4465, -1.654]}, "HitSheets": {"13": [[0.07, -1.34, 1.72, 2.196], [0.88, -1.076, 1.72, 2.196], [1.372, 0.032, 1.719, 2.194], [1.094, 1.165, 1.736, 2.106], [0.71, 1.338, 1.735, 1.884]], "15": [[-0.035, -1.33, 1.725, 2.195], [-0.801, -1.039, 1.72, 2.195], [-1.262, 0.067, 1.718, 2.196], [-0.972, 1.181, 1.735, 2.105], [-0.537, 1.294, 1.734, 1.862]]}, "MainGunGate": 1429850777, "Slot5": "passive", "Hud": ["pack/hud-passive.ps1"]},
+    {"Id": "IVJ", "OpenLocks": [1147974070, 2964888493, 3071717860], "Icons": true, "ApShellItem": "ID_IVJ_ITEM_HE88", "Mod": "IVJ/v4213.fbmod", "Base": "ref/TigerE_v87.fbmod", "Vehicle": "gameplay/vehicles/custom_ivj/custom_ivj", "BotFolder": "GER_A7V_VJ", "HullMgPart": 5, "HullMgUnlock": 2818069778, "Mesh": "gameplay/vehicles/custom_ivj/ivj_mesh", "Slot5": "passive", "Hud": ["pack/hud-passive.ps1"]},
+    {"Id": "IS2", "OpenLocks": [3731413318, 3071717860], "Icons": true, "Mod": "IS2/v4429.fbmod", "Base": "ref/TigerE_v87.fbmod", "Vehicle": "gameplay/vehicles/custom_is2/custom_is2", "BotFolder": "GER_A7V_IS", "Slot5": "passive", "Hud": ["pack/hud-passive.ps1"]}
+  ]
+}

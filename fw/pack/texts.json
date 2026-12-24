@@ -1,0 +1,452 @@
+{
+ "42bdf54e": {
+  "id": "IVF1_IDESC_COAXHMG",
+  "zh": "與主砲同軸的機槍，由駕駛員操作。",
+  "en": "Machine gun mounted alongside the main gun, operated by the driver."
+ },
+ "2213ac24": {
+  "id": "IVF1_IDESC_HE88",
+  "zh": "對付步兵與輕型目標特別有效的高爆彈。彈道彎曲，可連續發射 6 發。",
+  "en": "HE shell, highly effective against infantry and light targets. Arched trajectory; can fire 6 rounds in quick succession."
+ },
+ "f6dc2410": {
+  "id": "IVF1_IDESC_HULLMG",
+  "zh": "裝在車體右前方球形槍座的 機槍，由副駕駛操作。",
+  "en": "Machine gun in the ball mount at the front right of the hull, operated by the co-driver."
+ },
+ "4aba4fe5": {
+  "id": "IVF1_IDESC_SPOTLIGHT",
+  "zh": "按 5 開啟探照燈，致盲並標記前方的敵人。",
+  "en": "Press 5 to turn on the searchlight, blinding and spotting enemies ahead."
+ },
+ "0c822b75": {
+  "id": "IVF1_ITEM_COAXHMG",
+  "zh": "同軸機槍",
+  "en": "Coaxial MG"
+ },
+ "f7243bab": {
+  "id": "IVF1_ITEM_HE88",
+  "zh": "75mm 高爆彈",
+  "en": "75mm HE Shell"
+ },
+ "524eb157": {
+  "id": "IVF1_ITEM_HULLMG",
+  "zh": "車體機槍",
+  "en": "Hull MG"
+ },
+ "9664abcc": {
+  "id": "IVF1_ITEM_SPOTLIGHT",
+  "zh": "探照燈",
+  "en": "Searchlight"
+ },
+ "48233c58": {
+  "id": "IVF1_PKG_F1",
+  "zh": "中型步兵支援坦克",
+  "en": "Medium Infantry Support Tank"
+ },
+ "4c8ac79a": {
+  "id": "IVF1_PKG_F1B",
+  "zh": "中型步兵支援坦克（預留）",
+  "en": "Medium Infantry Support Tank (Reserved)"
+ },
+ "537729f8": {
+  "id": "IVF1_PKG_F1B_DESC",
+  "zh": "與中型步兵支援坦克相同配置，暫時佔位。",
+  "en": "Identical loadout to the Medium Infantry Support Tank package; placeholder slot."
+ },
+ "9fac4576": {
+  "id": "IVF1_PKG_F1_DESC",
+  "zh": "適合近距離支援步兵。配備高爆彈、補給箱與探照燈。",
+  "en": "Suited for close infantry support. Equipped with HE shells, supplies and a searchlight."
+ },
+ "67718595": {
+  "id": "IVF1_VDESC",
+  "zh": "德國四號坦克 F1 型，適合支援步兵，配備 75mm 短管主砲、同軸與車體機槍、補給箱，以及能致盲並標記敵人的探照燈。",
+  "en": "The German Panzer IV Ausf. F1 infantry support tank, with a short 75mm gun, coaxial and hull machine guns, supplies, and a searchlight that blinds and spots enemies."
+ },
+ "6776ef97": {
+  "id": "IVF1_VNAME",
+  "zh": "四號 F1 型",
+  "en": "Panzer IV Ausf. F1"
+ },
+ "3f18fb9b": {
+  "id": "IVF1_VNAME_UP",
+  "zh": "四號 F1 型",
+  "en": "Panzer IV Ausf. F1"
+ },
+ "58c3d817": {
+  "id": "IVJ_IDESC_HE88",
+  "zh": "對付裝甲目標特別有效的穿甲彈。初速高，彈道平直。",
+  "en": "AP shell, highly effective against armor. High velocity and a flat trajectory."
+ },
+ "9a4718c3": {
+  "id": "IVJ_IDESC_HULLMG",
+  "zh": "裝在車體右前方球形槍座的 MG34 機槍，由副駕駛操作。",
+  "en": "MG34 machine gun in the ball mount at the front right of the hull, operated by the co-driver."
+ },
+ "720a96f6": {
+  "id": "IVJ_IDESC_SMINE",
+  "zh": "按 5 向車身四周拋射 8 枚 S 雷。冷卻 30 秒。",
+  "en": "Press 5 to launch 8 S-mines around the hull. 30 second cooldown."
+ },
+ "9bb5353e": {
+  "id": "IVJ_ITEM_HE88",
+  "zh": "75mm 穿甲彈",
+  "en": "75mm AP Shell"
+ },
+ "5f045baa": {
+  "id": "IVJ_ITEM_HULLMG",
+  "zh": "車體機槍",
+  "en": "Hull MG"
+ },
+ "132798fd": {
+  "id": "IVJ_ITEM_SMINE",
+  "zh": "S 雷",
+  "en": "S-Mines"
+ },
+ "4bedfb5e": {
+  "id": "IVJ_PKG_J",
+  "zh": "中型反裝甲坦克",
+  "en": "Medium Anti-Armor Tank"
+ },
+ "c9ad6760": {
+  "id": "IVJ_PKG_JB",
+  "zh": "中型反裝甲坦克（預留）",
+  "en": "Medium Anti-Armor Tank (Reserved)"
+ },
+ "07f2957e": {
+  "id": "IVJ_PKG_JB_DESC",
+  "zh": "與中型反裝甲坦克相同配置，暫時佔位。",
+  "en": "Identical loadout to the Medium Anti-Armor Tank package; placeholder slot."
+ },
+ "2905583c": {
+  "id": "IVJ_PKG_J_DESC",
+  "zh": "適合在遠距離對付裝甲目標。配備穿甲彈與 S 雷，能擊退近身的敵人。",
+  "en": "Suited for fighting armor at long range. Equipped with AP shells and S-mines that drive off nearby enemies."
+ },
+ "4c56ada8": {
+  "id": "IVJ_VDESC",
+  "zh": "德國四號坦克 J 型，擅長對付裝甲目標，配備 75mm 長管主砲、同軸與車體機槍、砲塔煙霧彈，以及近防 S 雷。",
+  "en": "The German Panzer IV Ausf. J, built to fight armor, with a long 75mm gun, coaxial and hull machine guns, turret smoke launchers, and close-defense S-mines."
+ },
+ "4c5c17aa": {
+  "id": "IVJ_VNAME",
+  "zh": "四號 J 型",
+  "en": "Panzer IV Ausf. J"
+ },
+ "4bd78ece": {
+  "id": "IVJ_VNAME_UP",
+  "zh": "四號 J 型",
+  "en": "Panzer IV Ausf. J"
+ },
+ "bf0767d5": {
+  "id": "T3457_IDESC_AP57",
+  "zh": "按 5 依序投擲集束與輕型反坦克手榴彈。冷卻 10 秒。",
+  "en": "Press 5 to throw a bundle grenade, then a light anti-tank grenade. 10 second cooldown."
+ },
+ "bf0b0fb1": {
+  "id": "T3457_IDESC_HE57",
+  "zh": "對付裝甲目標特別有效的穿甲彈。可連續發射 4 發。",
+  "en": "AP shell, highly effective against armor. Can fire 4 rounds in quick succession."
+ },
+ "af3c4841": {
+  "id": "T3457_IDESC_HULLMG",
+  "zh": "裝在車體右前方球形槍座的 DT 機槍，由副駕駛操作。",
+  "en": "DT machine gun in the ball mount at the front right of the hull, operated by the co-driver."
+ },
+ "046ad562": {
+  "id": "T3457_IDESC_PERISCOPE",
+  "zh": "觀察員使用的潛望鏡，用來標記敵人，無法射擊。",
+  "en": "The observer's periscope, used to spot enemies. It cannot fire."
+ },
+ "bdd2bd3c": {
+  "id": "T3457_ITEM_AP57",
+  "zh": "反坦克手榴彈",
+  "en": "Anti-Tank Grenades"
+ },
+ "58cc4d9e": {
+  "id": "T3457_PKG_57",
+  "zh": "中型坦克獵手",
+  "en": "Medium Tank Hunter"
+ },
+ "725601a0": {
+  "id": "T3457_PKG_57B",
+  "zh": "中型坦克獵手（預留）",
+  "en": "Medium Tank Hunter (Reserved)"
+ },
+ "295597be": {
+  "id": "T3457_PKG_57B_DESC",
+  "zh": "與中型坦克獵手相同的配置，暫時佔位。",
+  "en": "The same loadout as the Medium Tank Hunter. A placeholder for now."
+ },
+ "ccf1127c": {
+  "id": "T3457_PKG_57_DESC",
+  "zh": "適合靠機動性獵殺坦克。配備穿甲彈與反坦克手榴彈，並能施放煙霧掩護。",
+  "en": "Suited for hunting tanks with its mobility. Equipped with AP shells and anti-tank grenades, and can deploy smoke for cover."
+ },
+ "129d6ee6": {
+  "id": "T3457_VDESC",
+  "zh": "蘇聯 T-34-57 中型坦克，機動性高，配備 57mm 長管反坦克主砲、同軸與車體機槍、煙霧，以及集束與輕型反坦克手榴彈。",
+  "en": "The highly mobile Soviet T-34-57 medium tank, with a long 57mm anti-tank gun, coaxial and hull machine guns, smoke, and bundle and light anti-tank grenades."
+ },
+ "4b3dc9fa": {
+  "id": "T3485_IDESC_AP88",
+  "zh": "在步兵附近空爆的榴霰彈。與高爆彈共用彈藥。",
+  "en": "Shrapnel shell that bursts near infantry. Shares its ammunition with the HE shell."
+ },
+ "6e813b51": {
+  "id": "T3485_IDESC_ARTILLERY",
+  "zh": "按 4 俯視瞄準並發射紅色信號彈，5 秒後呼叫 18 發砲彈轟擊。冷卻 120 秒。",
+  "en": "Press 4 to aim from above and fire a red flare. 18 shells land after 5 seconds. 120 second cooldown."
+ },
+ "e53335c0": {
+  "id": "T3485_IDESC_COAXHMG",
+  "zh": "與主砲同軸的機槍，由駕駛員操作。",
+  "en": "Machine gun mounted alongside the main gun, operated by the driver."
+ },
+ "4b4171d6": {
+  "id": "T3485_IDESC_HE88",
+  "zh": "對付步兵與輕型目標特別有效的高爆彈。",
+  "en": "HE shell, highly effective against infantry and light targets."
+ },
+ "22921e42": {
+  "id": "T3485_IDESC_HULLMG",
+  "zh": "裝在車體右前方球形槍座的 DT 機槍，由副駕駛操作。",
+  "en": "DT machine gun in the ball mount at the front right of the hull, operated by the co-driver."
+ },
+ "a8f977c3": {
+  "id": "T3485_IDESC_PERISCOPE",
+  "zh": "觀察員使用的潛望鏡，用來標記敵人，無法射擊。",
+  "en": "The observer's periscope, used to spot enemies. It cannot fire."
+ },
+ "383825a7": {
+  "id": "T3485_ITEM_COAXHMG",
+  "zh": "同軸機槍",
+  "en": "Coaxial MG"
+ },
+ "a1352d49": {
+  "id": "T3485_ITEM_HULLMG",
+  "zh": "車體機槍",
+  "en": "Hull MG"
+ },
+ "ddbdf743": {
+  "id": "T3485_PKG_88",
+  "zh": "中型支援坦克",
+  "en": "Medium Support Tank"
+ },
+ "957cdfe5": {
+  "id": "T3485_PKG_88B",
+  "zh": "中型支援坦克（預留）",
+  "en": "Medium Support Tank (Reserved)"
+ },
+ "ae6b2923": {
+  "id": "T3485_PKG_88B_DESC",
+  "zh": "與中型支援坦克相同的配置，暫時佔位。",
+  "en": "Same loadout as the Medium Support Tank. A placeholder for now."
+ },
+ "c9378b41": {
+  "id": "T3485_PKG_88_DESC",
+  "zh": "適合支援步兵推進。主砲配有高爆彈與榴霰彈，並能呼叫炮兵支援。",
+  "en": "Suited for supporting an infantry advance. Fires HE and shrapnel shells and can call in artillery support."
+ },
+ "3d6e7407": {
+  "id": "T3485_VDESC",
+  "zh": "蘇聯 T-34-85 中型坦克，機動靈活，配備 85mm 主砲、同軸與車體機槍、炮兵支援，以及在步兵附近空爆的榴霰彈。",
+  "en": "The agile Soviet T-34-85 medium tank, with an 85mm gun, coaxial and hull machine guns, artillery support, and shrapnel shells that burst near infantry."
+ },
+ "9fa5aef2": {
+  "id": "TIGERE_IDESC_AP88",
+  "zh": "對付裝甲目標特別有效的穿甲彈。只有選用時才會裝填。",
+  "en": "AP shell, highly effective against armor. Loaded only when selected."
+ },
+ "9fa956ce": {
+  "id": "TIGERE_IDESC_HE88",
+  "zh": "對付步兵與輕型目標特別有效的高爆彈。",
+  "en": "HE shell, highly effective against infantry and light targets."
+ },
+ "3087213a": {
+  "id": "TIGERE_IDESC_HULLMG",
+  "zh": "裝在車體右前方球形槍座的 MG34 機槍，由副駕駛操作。",
+  "en": "MG34 machine gun in the ball mount at the front right of the hull, operated by the co-driver."
+ },
+ "f06f37bb": {
+  "id": "TIGERE_IDESC_PERISCOPE",
+  "zh": "觀察員使用的潛望鏡，用來標記敵人，無法射擊。",
+  "en": "The observer's periscope, used to spot enemies. It cannot fire."
+ },
+ "a6ca203b": {
+  "id": "TIGERE_PKG_88",
+  "zh": "重型突破坦克",
+  "en": "Heavy Breakthrough Tank"
+ },
+ "800e27dd": {
+  "id": "TIGERE_PKG_88B",
+  "zh": "重型突破坦克（預留）",
+  "en": "Heavy Breakthrough Tank (Reserved)"
+ },
+ "bc602c1b": {
+  "id": "TIGERE_PKG_88B_DESC",
+  "zh": "與重型突破坦克相同的配置，暫時佔位，之後會換成虎式的改型。",
+  "en": "Same loadout as the Heavy Breakthrough Tank. A placeholder for a later Tiger variant."
+ },
+ "aa9c0f39": {
+  "id": "TIGERE_PKG_88_DESC",
+  "zh": "適合在遠距離對付坦克。主砲可在高爆彈與穿甲彈之間切換。",
+  "en": "Suited for fighting tanks at long range. The main gun can switch between HE and AP shells."
+ },
+ "a09d5dff": {
+  "id": "TIGERE_VDESC",
+  "zh": "德國六號坦克 E 型「虎式」，正面裝甲厚重，配備 88mm 主砲、同軸與車體機槍，以及能在遠距離擊毀坦克的穿甲彈。",
+  "en": "The German Panzer VI Ausf. E \"Tiger\". Thickly armored at the front, with an 88mm gun, coaxial and hull machine guns, and AP shells that destroy tanks at long range."
+ },
+ "a0a2c801": {
+  "id": "TIGERE_VNAME",
+  "zh": "虎式 E 型",
+  "en": "TIGER E"
+ },
+ "e30ff3c5": {
+  "id": "TIGERE_VNAME_UP",
+  "zh": "虎式 E 型",
+  "en": "Tiger E"
+ },
+ "d087d87a": {
+  "id": "skin",
+  "zh": "德軍坦克前期的標準暗灰色塗裝。",
+  "en": "Standard early-war dark grey finish of German tanks."
+ },
+ "d087d87c": {
+  "id": "skin",
+  "zh": "適合北非與乾燥地形的沙黃色塗裝。",
+  "en": "Sand yellow finish suited for North Africa and arid terrain."
+ },
+ "d087d87d": {
+  "id": "skin",
+  "zh": "暗灰底色配白色不規則條紋，適合雪地與城鎮。",
+  "en": "Dark grey base with irregular white stripes for snow and towns."
+ },
+ "d087d87b": {
+  "id": "skin",
+  "zh": "裝甲灰底色上刷冬季白色塗料，邊角磨損處露出底漆。",
+  "en": "Winter whitewash over panzer grey, worn through at the edges."
+ },
+ "3052476d": {
+  "id": "skin",
+  "zh": "後期暗黃底色配橄欖綠斑塊。",
+  "en": "Late-war dark yellow base with olive green patches."
+ },
+ "3052476f": {
+  "id": "skin",
+  "zh": "單一暗黃色塗裝，沒有額外迷彩。",
+  "en": "Plain dark yellow finish without extra camouflage."
+ },
+ "30524770": {
+  "id": "skin",
+  "zh": "冬季白色與暗黃、灰綠混合的過渡期塗裝。",
+  "en": "Transitional winter finish mixing white, dark yellow and grey-green."
+ },
+ "b470e475": {
+  "id": "skin",
+  "zh": "蘇聯坦克常見的 4BO 橄欖綠塗裝，沒有額外的迷彩與標記。",
+  "en": "The plain 4BO olive green of Soviet tanks, without camouflage or markings."
+ },
+ "0fe24214": {
+  "id": "skin",
+  "zh": "蘇聯坦克常見的 4BO 橄欖綠塗裝，沒有額外的迷彩與標記。",
+  "en": "The plain 4BO olive green of Soviet tanks, without camouflage or markings."
+ },
+ "30e7628f": {
+  "id": "skin name",
+  "zh": "黃綠斑塊",
+  "en": "Yellow & Green Mottle"
+ },
+ "501b7ced": {
+  "id": "IS2_VDESC",
+  "zh": "蘇聯 IS-2 重型坦克，火力強大，配備 122mm 分裝藥主砲、德什卡機槍、煙霧，以及能一次補滿發射藥的爆發裝填。",
+  "en": "The hard-hitting Soviet IS-2 heavy tank, with a 122mm gun loaded in separate charges, a roof-mounted DShK machine gun, smoke, and a rapid loading boost that fills every charge at once."
+ },
+ "078f9bae": {
+  "id": "IS2_PKG_122",
+  "zh": "重型狙擊坦克",
+  "en": "Heavy Sniper Tank"
+ },
+ "4547aa8c": {
+  "id": "IS2_PKG_122_DESC",
+  "zh": "適合在遠距離狙擊高價值目標。配備 122mm 分裝彈與爆發裝填。",
+  "en": "Suited for sniping high-value targets at long range. Equipped with 122mm separate-loading shells and rapid loading."
+ },
+ "f98311b0": {
+  "id": "IS2_PKG_122B",
+  "zh": "重型狙擊坦克（預留）",
+  "en": "Heavy Sniper Tank (Reserved)"
+ },
+ "ac7f31ce": {
+  "id": "IS2_PKG_122B_DESC",
+  "zh": "與重型狙擊坦克相同配置，暫時佔位。",
+  "en": "Identical loadout to the Heavy Sniper Tank package; placeholder slot."
+ },
+ "8d6de108": {
+  "id": "IS2_ITEM_HE122",
+  "zh": "122mm 分裝彈",
+  "en": "122mm Separate-Loading Shell"
+ },
+ "4e952ba1": {
+  "id": "IS2_IDESC_HE122",
+  "zh": "對付裝甲目標特別有效的分裝彈。最多裝三包發射藥，裝得越多，初速與威力越高。",
+  "en": "Separate-loading shell, highly effective against armor. Holds up to three charges; more charges mean higher velocity and power."
+ },
+ "88282b30": {
+  "id": "IS2_ITEM_DSHK",
+  "zh": "德什卡機槍",
+  "en": "DShK Machine Gun"
+ },
+ "d3d406a9": {
+  "id": "IS2_IDESC_DSHK",
+  "zh": "裝在車長塔上的德什卡機槍，由駕駛員操作。對付步兵與輕型載具特別有效。",
+  "en": "DShK machine gun on the commander's cupola, operated by the driver. Highly effective against infantry and light vehicles."
+ },
+ "4e1c8845": {
+  "id": "IS2_IDESC_AP122",
+  "zh": "按 5 後，下一次裝填直接補滿三包發射藥。冷卻 60 秒。",
+  "en": "Press 5 and the next reload fills all three charges. 60 second cooldown."
+ },
+ "bd95a6d4": {
+  "id": "IS2_SKIN_Native01",
+  "zh": "4BO 綠",
+  "en": "4BO Green"
+ },
+ "197efed2": {
+  "id": "IS2_SKIN_DESC_Native01",
+  "zh": "蘇聯坦克常見的 4BO 橄欖綠塗裝，沒有額外的迷彩與標記。",
+  "en": "The plain 4BO olive green of Soviet tanks, without camouflage or markings."
+ },
+ "197efed3": {
+  "id": "IS2_SKIN_DESC_Native02",
+  "zh": "大面積白色冬季塗料，邊緣磨損處露出綠漆。",
+  "en": "Heavy winter whitewash, worn at the edges to the green underneath."
+ },
+ "bd95a6d6": {
+  "id": "IS2_SKIN_Native03",
+  "zh": "森林三色",
+  "en": "Woodland Three-Tone"
+ },
+ "197efed4": {
+  "id": "IS2_SKIN_DESC_Native03",
+  "zh": "綠色底色配沙黃與棕褐斑塊。",
+  "en": "Green base with sand and brown patches."
+ },
+ "bd95a6d7": {
+  "id": "IS2_SKIN_Native04",
+  "zh": "沙漠紅褐",
+  "en": "Desert Red-Brown"
+ },
+ "197efed5": {
+  "id": "IS2_SKIN_DESC_Native04",
+  "zh": "沙黃底色配深紅褐斜紋。",
+  "en": "Sand yellow base with dark red-brown diagonal stripes."
+ },
+ "197efed6": {
+  "id": "IS2_SKIN_DESC_Native05",
+  "zh": "深綠、土黃與黑色交錯的斑塊。",
+  "en": "Dark green, ochre and black interleaved."
+ }
+}

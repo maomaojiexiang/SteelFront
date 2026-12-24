@@ -1,0 +1,8 @@
+﻿[Console]::OutputEncoding=[Text.Encoding]::UTF8
+$t="$PSScriptRoot\test";$M='{"name": "STEEL vehicles + Tarnopol 1944","version": "0.8138"}';$O='{"name": "Tarnopol 1944 operation","version": "0.8127"}'
+$c=@(@('mod+bot','bot-ok.dll',$M,'-dataPath "ModData/x"'),@('server','bot-ok.dll',$M,'-server -dataPath "ModData/x" -Game.Level a'),@('map only','bot-ok.dll',$O,'-dataPath "ModData/x"'),@('no mod','bot-ok.dll',$null,''),@('joining','bot-ok.dll',$M,'-Client.ServerIp 1.2.3.4:25200 -dataPath "ModData/x"'),@('other bot','bot-other.dll',$M,'-dataPath "ModData/x"'),@('no bot',$null,$M,'-dataPath "ModData/x"'))
+$ps=foreach($q in $c){$d="$t\case-$($q[0] -replace '\W','_')";if(Test-Path $d){[IO.Directory]::Delete($d,$true)};$null=mkdir "$d\ModData\x\Patch" -Force;Copy-Item "$t\host.exe","$t\dsound.dll" $d;if($q[1]){Copy-Item "$t\$($q[1])" "$d\dinput8.dll"};if($q[2]){[IO.File]::WriteAllText("$d\ModData\x\Patch\mods.json","[$($q[2])]")}
+ $i=New-Object Diagnostics.ProcessStartInfo "$d\host.exe",$q[3];$i.UseShellExecute=$false;$i.RedirectStandardOutput=$true;$i.WorkingDirectory=$d;[pscustomobject]@{N=$q[0];D=$d;P=[Diagnostics.Process]::Start($i)}}
+foreach($q in $ps){$o=$q.P.StandardOutput.ReadToEnd();$q.P.WaitForExit();"[$($q.N)] exit $($q.P.ExitCode) $($o.Trim())";$l="$($q.D)\steel-bots.log";"    log: "+$(if(Test-Path $l){(Get-Content $l)[1]}else{'none'})}
+"sha $((Get-FileHash "$PSScriptRoot\dsound.dll").Hash) size $((Get-Item "$PSScriptRoot\dsound.dll").Length)"
+$b=(Get-ChildItem 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC' -Directory|select -Last 1).FullName;& "$b\bin\Hostx64\x64\dumpbin.exe" /exports /dependents "$PSScriptRoot\dsound.dll"|Select-String '^\s+\d+\s+[0-9A-F]+\s[0-9A-F]|\.dll$'|%{"$_".Trim()}

@@ -1,0 +1,6 @@
+config.cmd
+*.fbmod
+*.fbproject
+*.log
+__pycache__/
+.export-output
