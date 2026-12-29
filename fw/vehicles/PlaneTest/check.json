@@ -1,0 +1,7 @@
+{
+ "donor_bundle": "vehicle_air_fighter_ger_halberstadt_clii",
+ "new_bundle": "vehicle_custom_planetest",
+ "extra_chunks": 48,
+ "extra_firstmip2": 5,
+ "must_h32_firstmip2": []
+}

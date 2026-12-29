@@ -14,6 +14,11 @@ if(![FrostySdk.ProfilesLibrary]::Initialize('bf1')){throw "profile"}
 Add-Type -TypeDefinition 'using System; using System.Reflection; public class BFProfile { public static void Register(){AppDomain.CurrentDomain.AssemblyResolve+=(s,e)=>new AssemblyName(e.Name).Name=="EbxClasses"?Assembly.LoadFrom("Profiles/BF1SDK.dll"):new AssemblyName(e.Name).Name=="Newtonsoft.Json"?Assembly.LoadFrom("ThirdParty/Newtonsoft.Json.dll"):null;} }'
 [BFProfile]::Register()
 [FrostySdk.TypeLibrary]::Initialize($true)
+# v0.1025 keep the property order of every ebx type fixed for the whole run: the ebx writer stores fields in reflection order, and that order can change
+# (a property looked up by name moves to the front) when .NET drops and rebuilds its cache. PlaneTest v0.1020-1024: HealthStateData.PartIndex moved in
+# front of Objects, the game read part number -1 as a list index and crashed (bf1 +0x391f1b). Holding the PropertyInfo arrays keeps the cache alive.
+Add-Type -TypeDefinition 'using System;using System.Linq;using System.Reflection;public static class PropHold{public static PropertyInfo[][] Keep;public static int Run(Assembly a){Keep=a.GetTypes().Select(t=>t.GetProperties()).ToArray();return Keep.Length;}}'
+"ebx types held: $([PropHold]::Run([FrostySdk.TypeLibrary]::GetType('HealthStateData').Assembly))"
 $fs=[FrostySdk.FileSystem]::new($StdGameDir)
 foreach($src in [FrostySdk.ProfilesLibrary]::Sources){$fs.AddSource($src.Path,$src.SubDirs)}
 $fs.Initialize($null)

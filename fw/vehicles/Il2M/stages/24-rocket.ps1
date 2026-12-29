@@ -1,0 +1,42 @@
+﻿
+$bO='gameplay/vehicles/common/projectiles/he_bomb_50kg_01/he_bomb_50kg_01_mesh';$sbMn=$ju+'rofs132_mesh';$bA=Copy-Ebx $bO $sbMn;$bA.RootObject.NameHash=Get-Hash32 $sbMn;$re=$am.GetResEntry($bO);$spec=(Get-Content "$cv\rofs.json" -Raw|ConvertFrom-Json).lods
+$script:raw=[IO.File]::ReadAllBytes("$cv\rofs.res");if($raw.Length -ne 3032 -or $raw.Length -ne $am.GetRes($re).Length){throw 'bomb header size'}
+$p=[BitConverter]::ToInt32($raw,88);if([Text.Encoding]::ASCII.GetString($raw,$p,$bO.Length).ToLower() -ne $bO -or $sbMn.Length -gt $bO.Length){throw 'bomb name'};PT $p $sbMn;P32 96 ($p+$sbMn.LastIndexOf('/')+1);P32 104 (Get-Hash32 $sbMn)
+for($i=0;$i -lt 3;$i++){$pos=144+176*$i;$b=[IO.File]::ReadAllBytes("$cv\rofs$i.bin");if($b.Length -ne $spec[$i].vsize+$spec[$i].isize -or [BitConverter]::ToInt32($raw,$pos+88) -ne $spec[$i].isize -or [BitConverter]::ToInt32($raw,$pos+92) -ne $spec[$i].vsize){throw "bomb bytes $i"}
+ $id=$am.AddChunk($b,$null,$null,[int[]]@($bid));$juChunks+=,@($id,[uint32](Get-Hash32 $sbMn));$id.ToByteArray().CopyTo($raw,$pos+100)
+ $t=[BitConverter]::ToInt32($raw,$pos+128);if([Text.Encoding]::ASCII.GetString($raw,$t,5) -ne 'Mesh:'){throw 'bomb lod name'};PT $t ('Mesh:'+$sbMn+'_lod'+$i);P32 ($pos+144) ($t+5+$sbMn.LastIndexOf('/')+1);P32 ($pos+152) (Get-Hash32 ($sbMn+'_lod'+$i))}
+$r=$am.AddRes($sbMn,[FrostySdk.Managers.ResourceType]$re.ResType,$re.ResMeta,$raw,[int[]]@($bid));$bA.RootObject.MeshSetResource=[FrostySdk.Ebx.ResourceRef]::new($r.ResRid)
+function New-BombTex($k,$file){$old='Gameplay/Vehicles/Common/Projectiles/HE_Bomb_50kg_01/T_HE_Bomb_50kg_01_'+$k;$new='Gameplay/Vehicles/Custom_Il2M/ROFS132_'+$k;$x=Copy-Ebx $old $new;$e=$am.GetResEntry($old);$q=$am.GetType().GetMethod('GetResAs').MakeGenericMethod([FrostySdk.Resources.Texture]).Invoke($am,@($e,$null))
+ $d=[IO.File]::ReadAllBytes($file);if($d.Length -ne $q.ChunkSize){throw "bomb texture $k"};$q.AssetNameHash=Get-Hash32 $new;$q.SetData($d);$q.ChunkId=$am.AddChunk($d,$null,$q,[int[]]@($bid));$z=$am.AddRes($new.ToLowerInvariant(),[FrostySdk.Managers.ResourceType]$e.ResType,$e.ResMeta,$q.SaveBytes(),[int[]]@($bid))
+ $x.RootObject.Resource=[FrostySdk.Ebx.ResourceRef]::new($z.ResRid);$null=Add-NewAsset $x @($bid);$script:juChunks+=,@($q.ChunkId,[uint32]$q.AssetNameHash);return $x}
+$bT=@{BaseColor=(New-BombTex 'CS' "$cv\rofs_cs.bc7");Normal=(New-BombTex 'NM' "$cv\rofs_n.bc7")};$n=0
+foreach($q in $bA.RootObject.Materials){foreach($p in $q.Internal.Shader.TextureParameters){$x=$bT["$($p.ParameterName)"];if($x){$p.Value=New-Ref $x;$n++}}};if($n -ne 2){throw "bomb textures $n"}
+$null=Add-NewAsset $bA @($bid);$newMesh[$am.GetEbxEntry($bO).Guid]=$bA
+if($juRkMesh.Count -ne 8){throw 'rocket meshes'};foreach($m in $juRkMesh){if($am.GetEbxEntry($m.Mesh.External.FileGuid).Name -notlike '*le_prieur_rockets_proxy_mesh'){throw 'stock rocket mesh'};$m.Mesh=New-Ref $bA;if($m.Mesh.External.FileGuid -ne $bA.FileGuid){throw 'hung rocket mesh'}}
+function SB-Clone($from,$to){$eb=Copy-Ebx $from $to;foreach($o in $eb.Objects){if([object]::ReferenceEquals($o,$eb.RootObject)){continue};$gh=$o.GetInstanceGuid();if($gh.ExportedGuid -ne [guid]::Empty){$o.SetInstanceGuid([FrostySdk.Ebx.AssetClassGuid]::new([guid]::NewGuid(),[int]$gh.InternalId))}};return $eb}
+function SB-Ref($x,$g){$r=[FrostySdk.IO.EbxImportReference]::new();$r.FileGuid=$x.FileGuid;$r.ClassGuid=$g;return [FrostySdk.Ebx.PointerRef]::new($r)}
+$rkFn='Gameplay/Vehicles/common/WeaponData/Halberstadt/Le_Prieur_Rockets';$rkPn=$rkFn+'_Projectile';$rkFe=$am.GetEbxEntry($rkFn);$rkPe=$am.GetEbxEntry($rkPn);$rkW=$juAll[379];if($rkW.WeaponFiring.External.FileGuid -ne $rkFe.Guid){throw 'rocket weapon'}
+function RK-Find($a,$t){$r=@();foreach($o in $a.Objects){if($o.GetType().Name -eq $t){$r+=,$o}};if($r.Count -ne 1){throw "$t $($r.Count)"};return $r[0]}
+function RK-Mat($pair,$hex){$pair.Packed=[Convert]::ChangeType([Convert]::ToUInt32($hex,16),$pair.Packed.GetType());return $pair}
+# projectile: direct 100 with the 37 mm armour-piercing material, blast 100 (full to 3 m, none at 6 m) with the material of the stock 115 kg bomb. A missile is networked: registry in 80-registration
+$rkP=SB-Clone $rkPn 'Gameplay/Vehicles/Custom_Il2M/ROFS132_Projectile';$rkB=RK-Find $rkP 'MissileEntityData';$rkX=RK-Find $rkP 'VeniceExplosionEntityData'
+$ap=$null;foreach($o in $am.GetEbx('Gameplay/Vehicles/common/WeaponData/Aircraft/Airplane_37mmCannon_Firing').Objects){if($o.GetType().Name -eq 'FiringFunctionData'){$ap=[uint32]$o.Shot.ProjectileData.Internal.MaterialPair.Packed}};if(($ap -shr 24) -ne 0x7a){throw "37 mm material $('{0:x8}' -f $ap)"}
+$mid=RK-Find $am.GetEbx('Gameplay/Vehicles/common/Projectiles/PUW_Bomb_115kg_01/PUW_Bomb_115kg_Projectile') 'VeniceExplosionEntityData';$bm=[uint32]$mid.MaterialPair.Packed;if(($bm -shr 24) -ne 0x50){throw "115 kg material $('{0:x8}' -f $bm)"}
+$ten=RK-Find $am.GetEbx('Gameplay/Vehicles/common/Projectiles/HE_Bomb_50kg_01/HE_Bomb_50kg_01_Projectile') 'VeniceExplosionEntityData'   # explosion effect, ground effect and push of the plane's own 50 kg bomb (80 damage, 6 m)
+$bm=[uint32](0x50000000L+([uint32]$ten.MaterialPair.Packed -band 0xffffff));if(($bm -shr 24) -ne 0x50){throw 'rocket blast material'}
+if($rkB.Damage -ne 100 -or $rkX.BlastDamage -ne 34 -or $rkX.BlastRadius -ne 2 -or $rkB.MaxCount -ne 8){throw 'stock rocket values changed'}
+$rkB.MaterialPair=RK-Mat $rkB.MaterialPair ('{0:x8}' -f $ap);$rkB.Mesh=New-Ref $bA
+$rkX.InnerBlastRadius=[single]3;$rkX.BlastRadius=[single]6;$rkX.BlastDamage=[single]100;$rkX.BlastImpulse=$ten.BlastImpulse;$rkX.MaterialPair=RK-Mat $rkX.MaterialPair ('{0:x8}' -f $bm);$fxWas=$am.GetEbxEntry($rkX.DetonationEffect.External.FileGuid).Name;$rkX.DetonationEffect=$ten.DetonationEffect
+if($rkX.InnerBlastRadius -ne 3 -or $rkX.BlastRadius -ne 6 -or $rkX.BlastDamage -ne 100 -or [uint32]$rkX.MaterialPair.Packed -ne $bm -or [uint32]$rkB.MaterialPair.Packed -ne $ap -or $rkB.Mesh.External.FileGuid -ne $bA.FileGuid -or $rkB.Explosion.Internal.BlastDamage -ne 100){throw 'rocket values'}
+
+if($rkB.MaxSpeed -ne 200 -or $rkB.EngineStrength -ne 50){throw 'stock rocket speed'};$rkB.MaxSpeed=[single]350;$rkB.EngineStrength=[single]150
+$null=Add-NewAsset $rkP @($bid);$juNetRk=@($rkB.GetInstanceGuid().ExportedGuid,$rkP.RootInstanceGuid)
+# firing: one press = a quick burst of two (the launch points alternate left/right), eight rounds, 40 s, fired by key 2 itself (871087120 = ConceptSelectInventoryItem2)
+$rkF=SB-Clone $rkFn 'Gameplay/Vehicles/Custom_Il2M/ROFS132_Firing';$rkFF=RK-Find $rkF 'FiringFunctionData';$rkWF=$rkF.RootObject.Data.Internal
+if($rkFF.Shot.ProjectileData.External.FileGuid -ne $rkPe.Guid -or $rkFF.Shot.Projectile.External.FileGuid -ne $rkPe.Guid -or $rkFF.Ammo.MagazineCapacity -ne 8 -or $rkFF.Shot.NumberOfBulletsPerShot -ne 1 -or $rkFF.FireLogic.FireInputAction -ne 1018135856 -or "$($rkFF.FireLogic.FireLogicTypeArray[0])" -ne 'fltBurstFire'){throw 'stock rocket firing values changed'}
+$s=$rkFF.Shot;$s.ProjectileData=SB-Ref $rkP $rkB.GetInstanceGuid().ExportedGuid;$s.Projectile=SB-Ref $rkP $rkP.RootInstanceGuid;$s.NumberOfBulletsPerBurst=2;if($s.InitialSpeed.z -ne 80){throw 'stock rocket launch speed'};$iv=$s.InitialSpeed;$iv.z=[single]120;$s.InitialSpeed=$iv;$rkFF.Shot=$s;if($rkFF.Shot.InitialSpeed.z -ne 120 -or $rkB.MaxSpeed -ne 350){throw 'rocket speed write'}
+$l=$rkFF.FireLogic;$l.FireLogicType=$l.FireLogicTypeArray[0];$l.RateOfFireForBurst=[single]900;$l.RateOfFire=[single]200;$ri=$l.ReloadInfoArray;$z=$ri[0];if($z.ReloadTime -ne 15){throw 'stock rocket reload'};$z.ReloadTime=[single]40;$ri[0]=$z;$l.ReloadInfoArray=$ri;$l.FireInputAction=871087120;$rkFF.FireLogic=$l
+$l=$rkFF.FireLogic;if("$($l.FireLogicType)" -ne 'fltBurstFire' -or $l.RateOfFireForBurst -ne 900 -or $l.ReloadInfoArray[0].ReloadTime -ne 40 -or $l.FireInputAction -ne 871087120 -or $rkFF.Shot.NumberOfBulletsPerBurst -ne 2 -or $rkFF.Shot.ProjectileData.External.FileGuid -ne $rkP.FileGuid){throw 'rocket firing values'}
+$null=Add-NewAsset $rkF @($bid);$rkW.WeaponFiring=SB-Ref $rkF $rkWF.GetInstanceGuid().ExportedGuid;if($rkW.WeaponFiring.External.FileGuid -ne $rkF.FileGuid){throw 'rocket weapon write'}
+$vehicle.Update();$am.ModifyEbx($newName,$vehicle)
+"ROFS-132: direct 100 (material $('{0:x8}' -f $ap)), blast 100 at 3/6 m (material $('{0:x8}' -f $bm)), burst of 2, 8 rounds, reload 40 s, key 2; explosion effect $fxWas -> $($am.GetEbxEntry($rkX.DetonationEffect.External.FileGuid).Name)"

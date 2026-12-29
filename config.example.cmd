@@ -8,3 +8,7 @@ rem original Battlefield 1 installation
 set STEEL_BF1=X:\Battlefield 1
 rem python 3.12 with numpy and pillow
 set STEEL_PYTHON=X:\python\python.exe
+rem Frosty Mod Manager folder
+set STEEL_FROSTY=X:\FrostyModManager
+rem folder for prepared sound files
+set STEEL_WORK=X:\steel-work

@@ -79,7 +79,9 @@ try{$proj.WriteToMod($pkOut,$ms,$false,[Threading.CancellationToken]::None)}catc
 if($Pack){$pkPy="$env:STEEL_PYTHON"
  & $pkPy -X utf8 "$PSScriptRoot\fuse_map.py" $StdRoot "$StdRoot\$Pack" $pkOut "$dir\v$StdTag-try.fbmod" $Ver $(if($Header){"$StdRoot\$Header"}else{''});if($LASTEXITCODE){throw 'fuse_map.py'}
  & powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$PSScriptRoot\CheckMap.ps1" -File "$dir\v$StdTag-try.fbmod" -Pack "$StdRoot\$Pack" -Delta $pkOut;if($LASTEXITCODE){throw 'CheckMap.ps1'}
- Move-Item "$dir\v$StdTag-try.fbmod" "$dir\v$StdTag.fbmod"}
+ # embed unreadable stock data, bake texts, complete the seat panels, then all release checks (official loader dll included)
+ & powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$PSScriptRoot\finish\Finish.ps1" -In "$dir\v$StdTag-try.fbmod" -Out "$dir\v$StdTag.fbmod";if($LASTEXITCODE){throw 'Finish.ps1'}
+ Remove-Item "$dir\v$StdTag-try.fbmod"}
 "mod: $dir\v$StdTag.fbmod"
 if($NoPack){return}
 # pack in a fresh process (0.8058: in-process packing fails once the build has made many edits; the same fbmod packs fine in a clean process)

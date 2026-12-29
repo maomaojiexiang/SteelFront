@@ -1,0 +1,21 @@
+{
+  "Title": "GangTieQianXian Plane Pack",
+  "Category": "Vehicles",
+  "Description": "Attack aircraft for BF1 (offline). One file, no other plane mod needed. Do not load together with the vehicle pack.",
+  "Out": "PlanePack",
+  "Atlases": [
+    {"Asset": "ui/textures/uivehicleicons", "Chunk": "e9cc2fc0-d631-8693-0fff-b99f15b2fc2b", "Width": 512},
+    {"Asset": "ui/shared/texturemappings/vehicledeploytexturestiny", "Chunk": "a896eabe-917b-c940-6c3b-52a736ef1631", "Width": 256, "Share": {"D5": "G2", "IL2N": "IL2M"}, "Place": {"IL2M": [56, 25]}},
+    {"Asset": "ui/static/sharedicons", "Chunk": "61e026ba-7c56-120c-326a-c3b9f5014d9b", "Width": 1024}
+  ],
+  "KnownDeadNote": "D-5 siren and brake: DataOwner of the copied horn settings still names the stock parameter ids. Same in the single D-5 pack, sounds confirmed in game.",
+  "KnownDead": ["fbac5924-6a7d-4567-93e0-4d4a231620ee/1c5f9743-6fdd-414d-9117-159c4e370230", "fbac5924-6a7d-4567-93e0-4d4a231620ee/e809bd33-ef5f-43e0-baa0-8768aa5fcbed", "be5e4b35-c105-4614-81d2-b5a9e3490887/1c5f9743-6fdd-414d-9117-159c4e370230", "be5e4b35-c105-4614-81d2-b5a9e3490887/e809bd33-ef5f-43e0-baa0-8768aa5fcbed"],
+  "HudAsset": "ui/ingame/hud/widgets/vehicleinventorylayoutwidget",
+  "SharedPattern": "^(gameplay/(blueprintbundles/vehicles_|teams/bfteamdata|vehiclespawnerprefabs/)|levels/|xpack[^/]*/|persistence/|ui/|localization/)",
+  "Cars": [
+    {"Id": "G2", "Car": "PlaneTest", "Mod": "PlaneTest/v1050.fbmod"},
+    {"Id": "D5", "Car": "StukaD5", "Mod": "StukaD5/v2021.fbmod"},
+    {"Id": "IL2M", "Car": "Il2M", "Mod": "Il2M/v3010.fbmod"},
+    {"Id": "IL2N", "Car": "Il2N", "Mod": "Il2N/v4006.fbmod"}
+  ]
+}

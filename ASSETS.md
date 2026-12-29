@@ -213,3 +213,216 @@
 | `Maus/converted/wreck.json` | 219 |
 | `Maus/converted/wreck_collision.hkres` | 111612 |
 | `Maus/converted/wreck_mesh.res` | 13348 |
+
+## PlaneTest
+
+| 文件 | 字节 |
+|---|---|
+| `PlaneTest/converted/cock.json` | 1923 |
+| `PlaneTest/converted/cock.res` | 22776 |
+| `PlaneTest/converted/cock0.bin` | 6910832 |
+| `PlaneTest/converted/cock1.bin` | 960448 |
+| `PlaneTest/converted/cock_cs.bc7` | 22369648 |
+| `PlaneTest/converted/cock_nma.bc7` | 22369648 |
+| `PlaneTest/converted/collision.hkres` | 196508 |
+| `PlaneTest/converted/ext.json` | 3509 |
+| `PlaneTest/converted/ext.res` | 53548 |
+| `PlaneTest/converted/ext0.bin` | 3932576 |
+| `PlaneTest/converted/ext1.bin` | 3719024 |
+| `PlaneTest/converted/ext2.bin` | 817888 |
+| `PlaneTest/converted/ext3.bin` | 561328 |
+| `PlaneTest/converted/ext4.bin` | 122208 |
+| `PlaneTest/converted/ext_cs.bc7` | 22369648 |
+| `PlaneTest/converted/ext_nma.bc7` | 22369648 |
+| `PlaneTest/converted/para.res` | 2680 |
+| `PlaneTest/converted/para0.bin` | 561312 |
+| `PlaneTest/converted/wreck.hkres` | 35468 |
+| `PlaneTest/converted/wreck.json` | 382 |
+| `PlaneTest/converted/wreck.res` | 9308 |
+| `PlaneTest/converted/wreck0.bin` | 2546704 |
+| `PlaneTest/converted/wreck1.bin` | 2151504 |
+| `PlaneTest/converted/wreck2.bin` | 468336 |
+| `PlaneTest/converted/wreck3.bin` | 148720 |
+| `PlaneTest/converted/wreck4.bin` | 54208 |
+| `PlaneTest/converted/wreck_cs.bc7` | 22369648 |
+
+## StukaD5
+
+| 文件 | 字节 |
+|---|---|
+| `StukaD5/converted/bomb.json` | 316 |
+| `StukaD5/converted/bomb.res` | 3032 |
+| `StukaD5/converted/bomb0.bin` | 142576 |
+| `StukaD5/converted/bomb1.bin` | 83040 |
+| `StukaD5/converted/bomb2.bin` | 54224 |
+| `StukaD5/converted/cock.json` | 2012 |
+| `StukaD5/converted/cock.res` | 22776 |
+| `StukaD5/converted/cock0.bin` | 6778192 |
+| `StukaD5/converted/cock1.bin` | 968288 |
+| `StukaD5/converted/cock_cs.bc7` | 22369648 |
+| `StukaD5/converted/cock_nma.bc7` | 22369648 |
+| `StukaD5/converted/collision.hkres` | 196508 |
+| `StukaD5/converted/ext.json` | 3961 |
+| `StukaD5/converted/ext.res` | 53548 |
+| `StukaD5/converted/ext0.bin` | 3550144 |
+| `StukaD5/converted/ext1.bin` | 3201552 |
+| `StukaD5/converted/ext2.bin` | 811952 |
+| `StukaD5/converted/ext3.bin` | 567120 |
+| `StukaD5/converted/ext4.bin` | 124608 |
+| `StukaD5/converted/ext_cs.bc7` | 22369648 |
+| `StukaD5/converted/ext_nma.bc7` | 22369648 |
+| `StukaD5/converted/para.res` | 2680 |
+| `StukaD5/converted/para0.bin` | 561312 |
+| `StukaD5/converted/sc1800_cs.bc7` | 349552 |
+| `StukaD5/converted/sc1800_n.bc7` | 349552 |
+| `StukaD5/converted/wreck.hkres` | 35468 |
+| `StukaD5/converted/wreck.json` | 380 |
+| `StukaD5/converted/wreck.res` | 9308 |
+| `StukaD5/converted/wreck0.bin` | 2307488 |
+| `StukaD5/converted/wreck1.bin` | 1651968 |
+| `StukaD5/converted/wreck2.bin` | 524336 |
+| `StukaD5/converted/wreck3.bin` | 161456 |
+| `StukaD5/converted/wreck4.bin` | 57728 |
+| `StukaD5/converted/wreck_cs.bc7` | 22369648 |
+
+## Il2M
+
+| 文件 | 字节 |
+|---|---|
+| `Il2M/converted/cock.json` | 2248 |
+| `Il2M/converted/cock.res` | 22776 |
+| `Il2M/converted/cock0.bin` | 6417776 |
+| `Il2M/converted/cock1.bin` | 665200 |
+| `Il2M/converted/cock_cs.bc7` | 22369648 |
+| `Il2M/converted/cock_nma.bc7` | 22369648 |
+| `Il2M/converted/cockatlas.json` | 968 |
+| `Il2M/converted/collision.hkres` | 196508 |
+| `Il2M/converted/ext.json` | 4661 |
+| `Il2M/converted/ext.res` | 53548 |
+| `Il2M/converted/ext0.bin` | 3717136 |
+| `Il2M/converted/ext1.bin` | 3201808 |
+| `Il2M/converted/ext2.bin` | 508832 |
+| `Il2M/converted/ext3.bin` | 479504 |
+| `Il2M/converted/ext4.bin` | 112640 |
+| `Il2M/converted/ext_cs.bc7` | 22369648 |
+| `Il2M/converted/ext_nma.bc7` | 22369648 |
+| `Il2M/converted/para.res` | 2680 |
+| `Il2M/converted/para0.bin` | 561312 |
+| `Il2M/converted/rofs.json` | 528 |
+| `Il2M/converted/rofs.res` | 3032 |
+| `Il2M/converted/rofs0.bin` | 208608 |
+| `Il2M/converted/rofs1.bin` | 121456 |
+| `Il2M/converted/rofs2.bin` | 94400 |
+| `Il2M/converted/rofs_cs.bc7` | 349552 |
+| `Il2M/converted/rofs_n.bc7` | 349552 |
+| `Il2M/converted/wreck.hkres` | 35468 |
+| `Il2M/converted/wreck.json` | 419 |
+| `Il2M/converted/wreck.res` | 9308 |
+| `Il2M/converted/wreck0.bin` | 1609648 |
+| `Il2M/converted/wreck1.bin` | 1222832 |
+| `Il2M/converted/wreck2.bin` | 500624 |
+| `Il2M/converted/wreck3.bin` | 139424 |
+| `Il2M/converted/wreck4.bin` | 42352 |
+| `Il2M/converted/wreck_cs.bc7` | 22369648 |
+
+## Il2N
+
+| 文件 | 字节 |
+|---|---|
+| `Il2N/converted/cock.json` | 2248 |
+| `Il2N/converted/cock.res` | 22776 |
+| `Il2N/converted/cock0.bin` | 6626592 |
+| `Il2N/converted/cock1.bin` | 709088 |
+| `Il2N/converted/cock_cs.bc7` | 22369648 |
+| `Il2N/converted/cock_nma.bc7` | 22369648 |
+| `Il2N/converted/collision.hkres` | 196508 |
+| `Il2N/converted/ext.json` | 4661 |
+| `Il2N/converted/ext.res` | 53548 |
+| `Il2N/converted/ext0.bin` | 3023552 |
+| `Il2N/converted/ext1.bin` | 2426272 |
+| `Il2N/converted/ext2.bin` | 434016 |
+| `Il2N/converted/ext3.bin` | 450592 |
+| `Il2N/converted/ext4.bin` | 105424 |
+| `Il2N/converted/ext_cs.bc7` | 22369648 |
+| `Il2N/converted/ext_nma.bc7` | 22369648 |
+| `Il2N/converted/para.res` | 2680 |
+| `Il2N/converted/para0.bin` | 561312 |
+| `Il2N/converted/wreck.hkres` | 35468 |
+| `Il2N/converted/wreck.json` | 419 |
+| `Il2N/converted/wreck.res` | 9308 |
+| `Il2N/converted/wreck0.bin` | 2160288 |
+| `Il2N/converted/wreck1.bin` | 1987744 |
+| `Il2N/converted/wreck2.bin` | 461952 |
+| `Il2N/converted/wreck3.bin` | 152160 |
+| `Il2N/converted/wreck4.bin` | 51088 |
+| `Il2N/converted/wreck_cs.bc7` | 22369648 |
+
+## Kugel
+
+| 文件 | 字节 |
+|---|---|
+| `Kugel/converted/0.bin` | 7961472 |
+| `Kugel/converted/1.bin` | 5439296 |
+| `Kugel/converted/2.bin` | 3330304 |
+| `Kugel/converted/3.bin` | 2406224 |
+| `Kugel/converted/4.bin` | 1747440 |
+| `Kugel/converted/5.bin` | 1248352 |
+| `Kugel/converted/Scorched.bc7` | 5592432 |
+| `Kugel/converted/Wreck.json` | 2096 |
+| `Kugel/converted/Wreck0.bin` | 2967920 |
+| `Kugel/converted/Wreck1.bin` | 2192784 |
+| `Kugel/converted/Wreck2.bin` | 1630160 |
+| `Kugel/converted/Wreck3.bin` | 1136624 |
+| `Kugel/converted/Wreck4.bin` | 812720 |
+| `Kugel/converted/Wreck5.bin` | 636000 |
+| `Kugel/converted/Wreck_NMA.bc7` | 5592432 |
+| `Kugel/converted/collision.hkres` | 139756 |
+| `Kugel/converted/collision86.hkres` | 139756 |
+| `Kugel/converted/diffuse.bc7` | 22369648 |
+| `Kugel/converted/geom.json` | 3349 |
+| `Kugel/converted/lods.json` | 617 |
+| `Kugel/converted/normal.bc7` | 22369648 |
+| `Kugel/converted/scope.bin` | 203748 |
+| `Kugel/converted/scope.json` | 233 |
+| `Kugel/converted/track_cs.bc7` | 699088 |
+| `Kugel/converted/track_nma.bc7` | 699088 |
+| `Kugel/converted/tracks.bin` | 367120 |
+| `Kugel/converted/tracks.json` | 70 |
+| `Kugel/converted/tracks_r.bin` | 367120 |
+| `Kugel/converted/wreck.hkres` | 17804 |
+
+## ZSU37
+
+| 文件 | 字节 |
+|---|---|
+| `ZSU37/converted/0.bin` | 5705360 |
+| `ZSU37/converted/1.bin` | 5397072 |
+| `ZSU37/converted/2.bin` | 3431728 |
+| `ZSU37/converted/3.bin` | 2522496 |
+| `ZSU37/converted/4.bin` | 1937856 |
+| `ZSU37/converted/5.bin` | 1476240 |
+| `ZSU37/converted/Scorched.bc7` | 5592432 |
+| `ZSU37/converted/Wreck.json` | 2087 |
+| `ZSU37/converted/Wreck0.bin` | 3092272 |
+| `ZSU37/converted/Wreck1.bin` | 2343920 |
+| `ZSU37/converted/Wreck2.bin` | 1756944 |
+| `ZSU37/converted/Wreck3.bin` | 1287104 |
+| `ZSU37/converted/Wreck4.bin` | 902192 |
+| `ZSU37/converted/Wreck5.bin` | 688592 |
+| `ZSU37/converted/Wreck_NMA.bc7` | 5592432 |
+| `ZSU37/converted/collision.hkres` | 139756 |
+| `ZSU37/converted/collision86.hkres` | 139756 |
+| `ZSU37/converted/collision86_7007.hkres` | 139756 |
+| `ZSU37/converted/collision_7007.hkres` | 139756 |
+| `ZSU37/converted/diffuse.bc7` | 22369648 |
+| `ZSU37/converted/geom.json` | 3279 |
+| `ZSU37/converted/lods.json` | 616 |
+| `ZSU37/converted/normal.bc7` | 22369648 |
+| `ZSU37/converted/scope.bin` | 233328 |
+| `ZSU37/converted/scope.json` | 233 |
+| `ZSU37/converted/track_cs.bc7` | 699088 |
+| `ZSU37/converted/track_nma.bc7` | 699088 |
+| `ZSU37/converted/tracks.bin` | 194896 |
+| `ZSU37/converted/tracks.json` | 70 |
+| `ZSU37/converted/tracks_r.bin` | 194896 |
+| `ZSU37/converted/wreck.hkres` | 17804 |

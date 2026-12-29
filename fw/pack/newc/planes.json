@@ -1,0 +1,132 @@
+{
+ "Title": "GangTieQianXian New Vehicles Pack",
+ "Category": "Vehicles",
+ "Description": "Attack aircraft and anti-air vehicles for BF1 (offline). One file. Do not load together with the vehicle pack or the plane pack.",
+ "Out": "NewPack",
+ "Together": [{"File": "ui/hud/vehiclehud/vehiclehudroot", "Needs": ["ui/hud/vehiclehud/vhudkugel", "ui/hud/vehiclehud/vhudzsu37"]}],
+ "Atlases": [
+  {
+   "Asset": "ui/textures/uivehicleicons",
+   "Chunk": "e9cc2fc0-d631-8693-0fff-b99f15b2fc2b",
+   "Width": 512
+  },
+  {
+   "Asset": "ui/shared/texturemappings/vehicledeploytexturestiny",
+   "Chunk": "a896eabe-917b-c940-6c3b-52a736ef1631",
+   "Width": 256,
+   "Share": {
+    "D5": "G2",
+    "IL2N": "IL2M"
+   },
+   "Place": {
+    "IL2M": [
+     56,
+     25
+    ]
+   }
+  },
+  {
+   "Asset": "ui/static/sharedicons",
+   "Chunk": "61e026ba-7c56-120c-326a-c3b9f5014d9b",
+   "Width": 1024
+  }
+ ],
+ "KnownDeadNote": "File ids change with every D-5 rebuild: check with nowhere.ps1 that they are still ju87_brake_patch and ju87_siren_patch. D-5 siren and brake: DataOwner of the copied horn settings still names the stock parameter ids. Same in the single D-5 pack, sounds confirmed in game.",
+ "KnownDead": [
+  "8139bcdc-3be4-4f74-8728-2684a75e2f1c/1c5f9743-6fdd-414d-9117-159c4e370230",
+  "8139bcdc-3be4-4f74-8728-2684a75e2f1c/e809bd33-ef5f-43e0-baa0-8768aa5fcbed",
+  "0cb828ad-17a5-4379-8a49-22154be68b61/1c5f9743-6fdd-414d-9117-159c4e370230",
+  "0cb828ad-17a5-4379-8a49-22154be68b61/e809bd33-ef5f-43e0-baa0-8768aa5fcbed"
+ ],
+ "SharedPattern": "^(gameplay/(blueprintbundles/vehicles_|teams/bfteamdata|vehiclespawnerprefabs/)|levels/|xpack[^/]*/|persistence/|ui/|localization/)",
+ "Cars": [
+  {
+   "Id": "G2",
+   "Car": "PlaneTest",
+   "Mod": "PlaneTest/v1051.fbmod",
+   "BotFolder": "Halberstadt_Ju87",
+   "OpenLocks": [
+    2034124275
+   ],
+   "Fire": 17190722,
+   "Vehicle": "gameplay/vehicles/custom_planetest/ju87g2"
+  },
+  {
+   "Id": "D5",
+   "Car": "StukaD5",
+   "Mod": "StukaD5/v2034.fbmod",
+   "BotFolder": "Halberstadt_D5",
+   "OpenLocks": [
+    1677139247
+   ],
+   "Fire": 17190722,
+   "Vehicle": "gameplay/vehicles/custom_stukad5/ju87d5"
+  },
+  {
+   "Id": "IL2M",
+   "Car": "Il2M",
+   "Mod": "Il2M/v3011.fbmod",
+   "BotFolder": "Halberstadt",
+   "OpenLocks": [
+    1677139247
+   ],
+   "Fire": 17190722,
+   "Vehicle": "gameplay/vehicles/custom_il2m/il2m"
+  },
+  {
+   "Id": "IL2N",
+   "Car": "Il2N",
+   "Mod": "Il2N/v4007.fbmod",
+   "BotFolder": "Bristol_F2B",
+   "OpenLocks": [
+    2034124275
+   ],
+   "Fire": 17190722,
+   "Vehicle": "gameplay/vehicles/custom_il2n/il2n"
+  },
+  {
+   "Id": "KUGEL",
+   "Car": "Kugel",
+   "Mod": "Kugel/v6012.fbmod",
+   "Base": "ref/TigerE_v87.fbmod",
+   "BotFolder": "GER_A7V_KUGL",
+   "OpenLocks": [
+    3731413318
+   ],
+   "HullMgUnlock": 2425537591,
+   "Tank": true,
+   "Vehicle": "gameplay/vehicles/custom_kugel/custom_kugel"
+  },
+  {
+   "Id": "ZSU",
+   "Car": "ZSU37",
+   "Mod": "ZSU37/v7012.fbmod",
+   "Base": "ref/TigerE_v87.fbmod",
+   "BotFolder": "GER_A7V_ZS37",
+   "OpenLocks": [
+    3731413318
+   ],
+   "Tank": true,
+   "Vehicle": "gameplay/vehicles/custom_zsu37/custom_zsu37"
+  }
+ ],
+ "Once": [
+  {
+   "Asset": "ui/ingame/hud/widgets/vehicleinventorylayoutwidget",
+   "From": "KUGEL"
+  },
+  {
+   "Asset": "ui/ingame/hud/widgets/vehiclestatusinfowidget",
+   "From": "KUGEL"
+  },
+  {
+   "Asset": "ui/ingame/hud/widgets/vehicleequipmentinventorylayoutwidget",
+   "From": "KUGEL"
+  },
+  {
+   "Asset": "ui/ingame/customization/logic/vehicleinventoryloadoutconfiguration",
+   "From": "KUGEL"
+  }
+ ],
+ "OnceNote": "weapon bar: the planes, the Kugelblitz and the ZSU-37 carry the same fixes in different number; the Kugelblitz has all of them"
+}
